@@ -1,0 +1,25 @@
+.logo {
+    display:inline-flex;
+    font-family: 'Figtree', sans-serif;
+}
+
+.logo-image-wrapper {
+    display:inline-grid;
+    vertical-align:middle;
+    background: white;
+    border-radius: 100%;
+    width: min(6vw, 130px);
+    height: min(6vw, 130px);
+    place-items: center center;
+}
+
+.logo-image {
+    width:80%;
+    height:80%
+}
+
+.logo-text {
+    font-size: min(6vw, 130px);
+    margin-left: min(1.5vw, 30px);
+    line-height: 1;
+}

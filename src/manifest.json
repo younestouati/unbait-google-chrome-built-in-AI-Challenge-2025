@@ -1,0 +1,43 @@
+{
+    "manifest_version": 3,
+    "name": "Unbait",
+    "version": "2.0",
+    "default_locale": "en",
+    "permissions": [
+      "activeTab",
+      "scripting",
+      "sidePanel",
+      "webNavigation",
+      "tabs",
+      "storage",
+      "alarms",
+      "unlimitedStorage"
+    ],
+    "optional_host_permissions": [
+      "<all_urls>"
+    ],
+    "background": {
+      "service_worker": "background.js",
+      "type": "module"
+    },
+    "side_panel": {
+      "default_path": "index.html"
+    },
+    "icons": {
+      "16": "on-16.png",
+      "48": "on-48.png",
+      "128": "on-128.png"
+    },
+    "action": {
+      "default_title": "Manage Unbait",
+      "default_icon": {
+        "16": "off-16-bw.png",
+        "48": "off-48-bw.png",
+        "128": "off-128-bw.png"
+      }
+    },
+    "web_accessible_resources": [{
+      "matches": ["<all_urls>"],
+      "resources": ["content.js", "lightbulb.svg", "Roboto-Bold.ttf", "Roboto-Medium.ttf"]
+    }]
+  }

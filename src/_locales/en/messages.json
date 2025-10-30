@@ -1,0 +1,402 @@
+{
+  "toggleButtonTooltipOn": {
+    "message": "Click to see the original headline",
+    "description": "Tooltip for toggle button when showing AI headline"
+  },
+  "toggleButtonTooltipOff": {
+    "message": "Click to see the AI generated headline",
+    "description": "Tooltip for toggle button when showing original headline"
+  },
+  "domainEnabledMessage": {
+    "message": "Domain enabled! Unbait is now processing links on this site and generating better headlines.",
+    "description": "Message shown in sidepanel when domain is successfully enabled"
+  },
+  "domainLabel": {
+    "message": "Domain:",
+    "description": "Label for the domain field in sidepanel"
+  },
+  "loading": {
+    "message": "Loading…",
+    "description": "Loading text when domain is being detected"
+  },
+  "working": {
+    "message": "Working…",
+    "description": "Text shown on button when processing is in progress"
+  },
+  "enableOnSite": {
+    "message": "Enable on this site",
+    "description": "Button text to enable extension on current site"
+  },
+  "grantPermissionAndEnable": {
+    "message": "Grant permission & Enable",
+    "description": "Button text when permissions need to be granted first"
+  },
+  "domainEnabledTitle": {
+    "message": "Unbait is now enabled on $DOMAIN$!",
+    "description": "Title for the domain enabled success message",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "domainEnabledDescription": {
+    "message": "Unbait has started working on the headlines you see here. Look for the icon next to headlines that have already been rewritten.",
+    "description": "Description of how unbait works after being enabled"
+  },
+  "domainEnabledExplanation": {
+    "message": "When Unbait is first enabled on a new site, it has a lot to do at once — so it needs a few minutes to catch up. After that, it will quietly rewrite new headlines in the background, even when this side panel is closed.",
+    "description": "Explanation of initial delay and background processing"
+  },
+  "aiWarningTitle": {
+    "message": "Warning",
+    "description": "Warning section title"
+  },
+  "aiWarningText": {
+    "message": "Unbait is powered by AI, and while it tries to make headlines clearer and more factual, it's far from perfect. It <highlight>will make mistakes</highlight> — sometimes minor, sometimes misleading. Always <highlight>use your judgment</highlight> and check the original headline or article when in doubt.",
+    "description": "Warning about AI-generated content reliability"
+  },
+  "okButton": {
+    "message": "OK",
+    "description": "Button to dismiss the success message"
+  },
+  "spinnerTooltipGenerating": {
+    "message": "Unbait is generating a new headline...",
+    "description": "Tooltip for spinner when actively generating"
+  },
+  "enabledViewTitle": {
+    "message": "Unbait is enabled on <highlight>$DOMAIN$</highlight>",
+    "description": "Title for enabled view",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enabledViewActiveText": {
+    "message": "Unbait is active and generating <highlight>$LENGTH$</highlight> headlines using <highlight>$PROMPT$</highlight>.",
+    "description": "Text showing current headline settings",
+    "placeholders": {
+      "length": {
+        "content": "$1",
+        "example": "medium"
+      },
+      "prompt": {
+        "content": "$2",
+        "example": "the default prompt"
+      }
+    }
+  },
+  "enabledViewClosePanelText": {
+    "message": "You can close this side panel - Unbait will continue to work in the background on this site.",
+    "description": "Information that panel can be closed"
+  },
+  "disableButtonText": {
+    "message": "Disable Unbait on $DOMAIN$",
+    "description": "Button to disable Unbait on current domain",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "customPromptText": {
+    "message": "a custom prompt",
+    "description": "Text indicating custom prompt is being used"
+  },
+  "defaultPromptText": {
+    "message": "the default prompt",
+    "description": "Text indicating default prompt is being used"
+  },
+  "notEnabledViewTitle": {
+    "message": "Unbait is not enabled on <highlight>$DOMAIN$</highlight>",
+    "description": "Title for not-enabled view",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "notEnabledViewIntro": {
+    "message": "You may want to enable Unbait on this site if $DOMAIN$…",
+    "description": "Introduction text for not-enabled view",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "notEnabledViewPublishesArticles": {
+    "message": "<strong>Publishes its own written articles</strong> — Unbait works best on news websites where most links lead to written articles on the same site (not links to external websites).",
+    "description": "First criterion for enabling Unbait"
+  },
+  "notEnabledViewUsesClickbait": {
+    "message": "<strong>Uses clickbait or vague headlines</strong> — Unbait replaces sensational or misleading headlines with calm, clear, AI-generated ones.",
+    "description": "Second criterion for enabling Unbait"
+  },
+  "workingButtonText": {
+    "message": "Working...",
+    "description": "Button text when processing"
+  },
+  "enableForDomainButtonText": {
+    "message": "Enable for $DOMAIN$",
+    "description": "Button text to enable for domain",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grantPermissionButtonText": {
+    "message": "Grant Permission & Enable",
+    "description": "Button text when permission needs to be granted"
+  },
+  "settingsViewTitle": {
+    "message": "Headline settings for <highlight>$DOMAIN$</highlight>",
+    "description": "Title for settings view",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "settingsViewIntro": {
+    "message": "Customize the headline generation settings for this domain.",
+    "description": "Introduction text for settings view"
+  },
+  "settingsLengthLabel": {
+    "message": "Length",
+    "description": "Label for headline length setting"
+  },
+  "lengthShort": {
+    "message": "Short",
+    "description": "Short length option"
+  },
+  "lengthMedium": {
+    "message": "Medium (Default)",
+    "description": "Medium length option (default)"
+  },
+  "lengthLong": {
+    "message": "Long",
+    "description": "Long length option"
+  },
+  "lengthExtraLong": {
+    "message": "Extra Long",
+    "description": "Extra long length option"
+  },
+  "customPromptLabel": {
+    "message": "Custom Prompt (advanced)",
+    "description": "Label for custom prompt setting"
+  },
+  "customPromptPlaceholder": {
+    "message": "Leave blank to use Unbait's default prompt",
+    "description": "Placeholder for custom prompt textarea"
+  },
+  "customPromptHelper": {
+    "message": "Use a custom prompt to influence the tone, style, or focus of generated headlines.",
+    "description": "Helper text for custom prompt"
+  },
+  "customPromptWarning": {
+    "message": "Be aware that Unbait may not always follow your instructions exactly — your mileage may vary!",
+    "description": "Warning about custom prompt limitations"
+  },
+  "previewChangesButton": {
+    "message": "Preview Changes",
+    "description": "Button to preview headline changes"
+  },
+  "applyToButton": {
+    "message": "Apply to $DOMAIN$",
+    "description": "Button to apply settings to domain",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "settingsChangedViewTitle": {
+    "message": "Headline settings updated for <highlight>$DOMAIN$</highlight>",
+    "description": "Title for settings changed view",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "settingsChangedViewText": {
+    "message": "Unbait is now reprocessing all headlines on $DOMAIN$ using the new settings. This may take a few minutes.",
+    "description": "Text explaining settings are being applied",
+    "placeholders": {
+      "domain": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "gotItButton": {
+    "message": "Got it",
+    "description": "Button to acknowledge and dismiss"
+  },
+  "previewViewTitle": {
+    "message": "Preview of <highlight>$LENGTH$</highlight> headlines with <highlight>$PROMPT$</highlight>",
+    "description": "Title for preview view",
+    "placeholders": {
+      "length": {
+        "content": "$1",
+        "example": "medium"
+      },
+      "prompt": {
+        "content": "$2",
+        "example": "the default prompt"
+      }
+    }
+  },
+  "previewForArticleLabel": {
+    "message": "For Article",
+    "description": "Label for article being previewed"
+  },
+  "previewCurrentHeadlineLabel": {
+    "message": "Unbait currently generates this headline:",
+    "description": "Label for current AI headline"
+  },
+  "previewNewHeadlineLabel": {
+    "message": "With the new settings it will generate a headline like this:",
+    "description": "Label for new preview headline"
+  },
+  "previewGeneratingText": {
+    "message": "Generating preview headline with AI...",
+    "description": "Loading text while generating preview"
+  },
+  "previewNoHeadlinesError": {
+    "message": "No processed headlines available for preview",
+    "description": "Error when no headlines are available"
+  },
+  "previewFailedError": {
+    "message": "Failed to load preview",
+    "description": "Error when preview fails to load"
+  },
+  "previewGenerateFailedError": {
+    "message": "Failed to generate preview",
+    "description": "Error when headline generation fails"
+  },
+  "closePreviewButton": {
+    "message": "Close Preview",
+    "description": "Button to close preview view"
+  },
+  "faqViewTitle": {
+    "message": "Frequently Asked Questions",
+    "description": "Title for FAQ view"
+  },
+  "faqWhatIsQuestion": {
+    "message": "What is Unbait?",
+    "description": "FAQ question about what Unbait is"
+  },
+  "faqWhatIsAnswer": {
+    "message": "Unbait replaces clickbait headlines on news websites with calm, clear, AI-generated ones — so you can read the news without the noise. It's designed specifically for news sites, and you can enable or disable it per site.",
+    "description": "FAQ answer about what Unbait is"
+  },
+  "faqHowWorksQuestion": {
+    "message": "How does it work?",
+    "description": "FAQ question about how Unbait works"
+  },
+  "faqHowWorksAnswer": {
+    "message": "Unbait scans the page for article links, fetches the articles in the background, and uses AI to rewrite their headlines to be more factual and direct.",
+    "description": "FAQ answer about how Unbait works"
+  },
+  "faqAllLinksQuestion": {
+    "message": "Does it work on all links?",
+    "description": "FAQ question about link coverage"
+  },
+  "faqAllLinksAnswer": {
+    "message": "Not quite. You should expect that many links won't be changed by Unbait. It focuses on links that lead to text-based news articles. Links to video pages, image galleries, live updates, or external sites (where Unbait hasn't been enabled) won't always be processed. There can also be technical reasons why Unbait is unable to process certain articles — in those cases, headlines are left unchanged.",
+    "description": "FAQ answer about link coverage"
+  },
+  "faqAllPagesQuestion": {
+    "message": "Does it work on all pages?",
+    "description": "FAQ question about page coverage"
+  },
+  "faqAllPagesAnswer": {
+    "message": "Unbait works best on news websites with text-based articles. It may not activate on pages that don't follow a typical news layout or lack recognizable article links. Also, Unbait is not design to work on social media sites, social bookmarking sites (like reddit.com), forums, or non-news websites.",
+    "description": "FAQ answer about page coverage"
+  },
+  "faqEnableEverywhereQuestion": {
+    "message": "Should I enable it on every news website?",
+    "description": "FAQ question about enabling on all sites"
+  },
+  "faqEnableEverywhereAnswer": {
+    "message": "Probably not. On sites that already use good, informative headlines, you're better off without Unbait. But on sites that rely heavily on clickbait, Unbait can make a big difference and significantly improve your reading experience.",
+    "description": "FAQ answer about enabling on all sites"
+  },
+  "faqTrackingQuestion": {
+    "message": "Does it track me?",
+    "description": "FAQ question about tracking"
+  },
+  "faqTrackingAnswer": {
+    "message": "No. Unbait runs entirely in your browser. Nothing about your browsing or reading habits is sent anywhere.",
+    "description": "FAQ answer about tracking"
+  },
+  "faqLanguagesQuestion": {
+    "message": "Supported languages?",
+    "description": "FAQ question about language support"
+  },
+  "faqLanguagesAnswer": {
+    "message": "Unbait officially supports English, but it can also work in many other major Western languages. Just note that results may be less reliable — both in factual accuracy and grammar — when used in other languages.",
+    "description": "FAQ answer about language support"
+  },
+  "faqRemoveIconQuestion": {
+    "message": "Can I remove the icon next to headlines?",
+    "description": "FAQ question about removing icon"
+  },
+  "faqRemoveIconAnswer": {
+    "message": "No. The icon serves two important purposes: it shows that the headline was generated by AI (so you can treat it with proper caution) and it lets you toggle between the AI-generated and original headline.",
+    "description": "FAQ answer about removing icon"
+  },
+  "faqMistakesQuestion": {
+    "message": "Does unbait make mistakes?",
+    "description": "FAQ question about AI mistakes"
+  },
+  "faqMistakesAnswer": {
+    "message": "Yes — unbait will make mistakes, and sometimes it will be downright misleading. AI can misunderstand context, sarcasm, or tone. If something seems off, click the icon to check the original headline or read the article.",
+    "description": "FAQ answer about AI mistakes"
+  },
+  "modelDownloadViewTitle": {
+    "message": "Getting unbait ready",
+    "description": "Title for model download view"
+  },
+  "modelDownloadViewExplanation": {
+    "message": "Unbait runs on an AI system built right into your browser. It’s now downloading everything it needs to start improving headlines.",
+    "description": "Explanation of why model download is needed"
+  },
+  "modelDownloadStatusLabel": {
+    "message": "Status:",
+    "description": "Label for download status"
+  },
+  "modelDownloadStatusPreparing": {
+    "message": "Preparing to download...",
+    "description": "Status text when model is downloadable but not yet downloading"
+  },
+  "modelDownloadStatusDownloading": {
+    "message": "Downloading...",
+    "description": "Status text when model is actively downloading"
+  },
+  "modelDownloadStatusFinalizing": {
+    "message": "Just wrapping things up — this may take another moment.",
+    "description": "Status text when download is complete but model is being unpacked/loaded"
+  },
+  "modelDownloadViewTimeEstimate": {
+    "message": "This may take a few minutes. Feel free to close this panel. Unbait will finish setting up in the background.",
+    "description": "Time estimate and background download info"
+  },
+  "modelDownloadError": {
+    "message": "Failed to download the AI model. Please check your internet connection and try reloading the extension.",
+    "description": "Error message when model download fails"
+  }
+}
